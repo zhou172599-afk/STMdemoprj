@@ -1,0 +1,28 @@
+# Build output
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+MDK-ARM/
+Objects/
+Listings/
+
+# IDE-specific files
+*.su
+*.bak
+*.user
+*.options
+*.tmp
+*.log
+*.out
+*.map
+*.d
+*.o
+*.crf
+*.htm
+
+# Binary files
+*.hex
+*.bin
+*.elf
+*.axf
+*.srec
